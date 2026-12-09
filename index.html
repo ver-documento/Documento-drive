@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documento</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #fce7f3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.contenedor {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 400px;
+    box-shadow: 0 8px 25px #0002;
+}
+
+h1 {
+    color: #333;
+}
+
+p {
+    color: #666;
+    font-size: 18px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#mensaje {
+    display: none;
+    margin-top: 25px;
+    font-size: 23px;
+    color: #e11d48;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+    <h1>Un momento...</h1>
+    <p>Hay algo que quiero mostrarte.</p>
+
+    <button onclick="abrir()">Continuar</button>
+
+    <div id="mensaje">
+        😂 ¡JAJAJA! ¡ERA UNA BROMA!
+        <p>¡Has caído! 🎉</p>
+    </div>
+</div>
+
+<script>
+function abrir() {
+    document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
